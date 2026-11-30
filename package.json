@@ -1,0 +1,17 @@
+{
+  "name": "xyz-bank-screenplay-e2e",
+  "version": "1.0.0",
+  "description": "Tests E2E con patrón Screenplay para XYZ Bank (GlobalSQA)",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:customer": "cypress run --spec 'cypress/e2e/customer/**/*.cy.js'",
+    "cy:run:manager": "cypress run --spec 'cypress/e2e/manager/**/*.cy.js'",
+    "cy:run:sad": "cypress run --spec 'cypress/e2e/customer/sadPath.cy.js'",
+    "cy:run:evil": "cypress run --spec 'cypress/e2e/customer/evilPath.cy.js'",
+    "cy:run:all-paths": "cypress run --spec 'cypress/e2e/**/*.cy.js'"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}

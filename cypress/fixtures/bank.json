@@ -1,0 +1,18 @@
+{
+  "existingCustomers": [
+    "Harry Potter",
+    "Hermoine Granger",
+    "Neville Longbottom",
+    "Ron Weasly",
+    "Albus Dumbledore"
+  ],
+  "newCustomer": {
+    "firstName": "Camilo",
+    "lastName":  "Correa",
+    "postCode":  "ABA57"
+  },
+  "currencies": ["Dollar", "Pound", "Rupee"],
+  "depositAmount":  1500,
+  "withdrawAmount": 500,
+  "expectedBalanceAfterBoth": 1000
+}
